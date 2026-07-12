@@ -14,3 +14,7 @@ allprojects {
         mavenCentral()
     }
 }
+
+task testB2mDebugUnitTest {
+    dependsOn ':app:testB2mDebug'
+}
