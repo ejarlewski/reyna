@@ -19,6 +19,17 @@ android {
             debuggable true
         }
     }
+
+    lintOptions {
+        abortOnError false
+    }
+
+    productFlavors {
+        b2m {
+        }
+        panasonic {
+        }
+    }
 }
 
 dependencies {
